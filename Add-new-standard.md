@@ -1,5 +1,6 @@
 ## glue-bot
-- add the new standard to the `Canister` type and extend the signature of `create_guild` in `database.py` 
+- add the new standard to the `Canister` type and extend the signature of `create_guild` in `database.py`
+- add the new standard to the signature of the `add` command in `project.py`
 - add the `did` file and make sure you check ownership in `user_has_tokens` in `utils.py`
     - be aware of the return type of the and the method interface
 
