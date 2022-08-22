@@ -1,3 +1,3 @@
 Welcome to the glue wiki!
 
-- [add new standard](/Add-new-standard)
+- [add new standard](https://github.com/glue-org/glue/wiki/Add-new-standard)
